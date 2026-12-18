@@ -1,0 +1,12 @@
+{application,wordle_bot,
+             [{config_mtime,1797573390},
+              {optional_applications,[]},
+              {applications,[kernel,stdlib,elixir,logger,inets,ssl,crypto,
+                             public_key,jason]},
+              {description,"wordle_bot"},
+              {modules,['Elixir.WordleBot','Elixir.WordleBot.CLI',
+                        'Elixir.WordleBot.Client','Elixir.WordleBot.Filter',
+                        'Elixir.WordleBot.Game','Elixir.WordleBot.Solver',
+                        'Elixir.WordleBot.Stats','Elixir.WordleBot.Words']},
+              {registered,[]},
+              {vsn,"1.0.0"}]}.

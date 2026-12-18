@@ -1,0 +1,59 @@
+
+Loading words from '../docs/words.txt'...
+Loaded 12974 candidate words.
+
+Registering bot 'HarshithBot'...
+Registered. ID: d5201f20-faaf-11f1-81c3-56000707b8f9
+
+Running 1000 games...
+
+curl: (28) Failed to connect to wordle-api.we4shakthi.in port 443 after 134736 ms: Could not connect to server
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+  [WARN] Game 36 error: Create game error: {:curl_exit, 6, "\n000"}
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+  [WARN] Game 37 error: Create game error: {:curl_exit, 6, "\n000"}
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+  [WARN] Game 38 error: Create game error: {:curl_exit, 6, "\n000"}
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+curl: (6) Could not resolve host: wordle-api.we4shakthi.in
+  Progress: 100/1000  |  Wins: 95/100  |  Avg guesses: 4.46
+  Progress: 200/1000  |  Wins: 189/200  |  Avg guesses: 4.53
+  Progress: 300/1000  |  Wins: 277/300  |  Avg guesses: 4.45
+  Progress: 400/1000  |  Wins: 366/400  |  Avg guesses: 4.43
+  Progress: 500/1000  |  Wins: 460/500  |  Avg guesses: 4.43
+  Progress: 600/1000  |  Wins: 549/600  |  Avg guesses: 4.45
+  Progress: 700/1000  |  Wins: 645/700  |  Avg guesses: 4.47
+  Progress: 800/1000  |  Wins: 738/800  |  Avg guesses: 4.46
+  Progress: 900/1000  |  Wins: 834/900  |  Avg guesses: 4.49
+  Progress: 1000/1000  |  Wins: 929/1000  |  Avg guesses: 4.48
+
+======================================================
+  FINAL STATISTICS  (1000 games)
+======================================================
+  Games won:   929 / 1000  (92.9%)
+  Games lost:  71 / 1000  (7.1%)
+  Avg guesses (wins): 4.484
+
+  Attempt distribution:
+    1 guess(es):    0  
+    2 guess(es):   11  █
+    3 guess(es):  113  █████████
+    4 guess(es):  358  ██████████████████████████████
+    5 guess(es):  309  ██████████████████████████
+    6 guess(es):  138  ████████████
+
+  Sample failed game guesses (up to 5):
+    crane → seles → mokes → dotes → doses → doxes
+    
+    
+    
+    crane → sales → laded → laxed → lated → lamed
+======================================================
