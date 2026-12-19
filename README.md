@@ -13,6 +13,7 @@ A complete Wordle solver and web application project developed by **VIT Team 12*
 
 1. Clone the repository:
    ```bash
-   git clone https://repo.we4shakthi.in/bvrit/vit_team_12_wordle.git
+   git clone https://github.com/HARSHITH-RAYAVARAPU/wordle-bot-and-webapp.git
+   
    ```
 2. Navigate to `wordle_bot/` (Elixir) or `bot/` / `webapp/` (Python) to run the solver or web server.
