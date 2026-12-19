@@ -26,7 +26,7 @@ from pathlib import Path
 # Config
 # ---------------------------------------------------------------------------
 
-PORT       = 8080
+PORT       = int(os.environ.get("PORT", 8080))
 BASE_URL   = "https://wordle-api.we4shakthi.in"
 WORDS_FILE = str(Path(__file__).parent.parent / "docs" / "words.txt")
 BOT_NAME   = "WordleWebBot"
